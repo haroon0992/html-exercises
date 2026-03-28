@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Character encoding for proper text display -->
+    <meta charset="UTF-8">
+    <!-- Viewport meta tag for responsive design -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Page title shown in browser tab -->
+    <title>The Wondering Photographer - Travel Photography</title>
+    
+    <style>
+        /* CSS Reset and Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #000;
+            background-color: #ff69b4;
+            padding: 20px;
+        }
+
+        /* Main container */
+        .container {
+            max-width: 500px;
+            margin: 0 auto;
+        }
+
+        /* Decorative header divider */
+        .header-divider {
+            text-align: center;
+            
+            margin-bottom: 10px;
+        }
+
+        .header-divider img {
+            width: 520px;
+            height: auto;
+        }
+
+        /* Shopping cart icon */
+        .cart-icon {
+            text-align: right;
+            margin-bottom: 20px;
+            
+        }
+
+        /* Gallery - vertical stack using Flexbox */
+        .gallery {
+            display: flex;
+            flex-direction: column;
+            gap: 0;
+        }
+
+        /* Individual photo card */
+        .photo-card {
+            background: #fff;
+            margin-bottom: 20px;
+            overflow: hidden;
+        }
+
+        /* Photo image styling */
+        .photo-card img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        /* Photo description section */
+        .photo-description {
+            background: #fff;
+            padding: 15px;
+            color: #00ffff;
+        }
+
+        .photo-description p {
+            margin-bottom: 10px;
+            font-size: 1rem;
+            font-weight: bold;
+        }
+
+        /* Button styling */
+        .photo-description button {
+            background-color: #ff1493;
+            color: white;
+            border: none;
+            padding: 8px 15px;
+            font-size: 0.9rem;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        .photo-description button:hover {
+            background-color: #c71585;
+        }
+
+        .photo-description button:focus {
+            outline: 2px solid #000;
+            outline-offset: 2px;
+        }
+
+        /* Footer styling */
+        footer {
+            background: transparent;
+            padding: 20px 0;
+            margin-top: 20px;
+            text-align: left;
+        }
+
+        footer p {
+            color: #000;
+            font-weight: bold;
+            margin-bottom: 15px;
+            background: transparent;
+        }
+
+        /* Navigation links */
+        footer ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        footer ul li {
+            margin-bottom: 5px;
+        }
+
+        footer ul li a {
+            color: #0000ff;
+            text-decoration: underline;
+            font-size: 1rem;
+        }
+
+        footer ul li a:hover {
+            color: #000080;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Main container for content -->
+    <div class="container">
+        
+        <!-- Decorativ header divider -->
+        <div class="header-divider">
+            <img src="photos for ex4/TheDivider.png"  alt="dividr">
+        </div>
+
+        <!-- Shopping icon -->
+        <div class="cart-icon">
+            <img src="photos for ex4/shopping (1).png" width="45px">
+        
+        </div>
+
+        <!-- Main content area -->
+        <main>
+            <!-- Gallery section using Flexbox vertical layout -->
+            <section class="gallery">
+                
+                <!-- Photo Card 1: Greenland Coast -->
+                <article class="photo-card">
+                    <img src="photos for ex4/OceanPhoto.jpg" alt="cliffs by the ocean coast in Greenland">
+                    <div class="photo-description">
+                        <p>This was from a fabulous trip to the cost of Greenland with my family. The water was lovely- but very cold!</p>
+                        <button type="button">Add to basket</button>
+                    </div>
+                </article>
+
+                <!-- Photo Card 2: Golden Gate Bridge -->
+                <article class="photo-card">
+                    <img src="photos for ex4/BridgePhoto.jpg" alt="Golden Gate Bridge in San Francisco photographed ">
+                    <div class="photo-description">
+                        <p>A picture of the Golden Gate Bridge. New York! New York!</p>
+                        <button type="button">Add to basket</button>
+                    </div>
+                </article>
+
+                <!-- Photo Card 3: Greenland Valley -->
+                <article class="photo-card">
+                    <img src="photos for ex4/ValleyPhoto.jpg" alt=" view of a deep valley in Greenland ">
+                    <div class="photo-description">
+                        <p>Another great photo from Greenland. It's a river valley where a glacier used to be.</p>
+                        <button type="button">Add to basket</button>
+                    </div>
+                </article>
+
+                <!-- Photo Card 4: Waterfall -->
+                <article class="photo-card">
+                    <img src="photos for ex4/WaterfallPhoto.jpg" alt="waterfall ">
+                    <div class="photo-description">
+                        <p>The waterfall made such a lovely sound. I could have fallen asleep!</p>
+                        <button type="button">Add to basket</button>
+                    </div>
+                </article>
+
+            </section>
+        </main>
+
+        
+        <footer>
+            <p>Copyright The Wondering Photographer 2018.</p>
+            <nav>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">About me</a></li>
+                </ul>
+            </nav>
+        </footer>
+    </div>
+</body>
+
+</html>

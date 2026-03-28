@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Character encoding for text display -->
+    <meta charset="UTF-8">
+    <!-- Viewport meta tag for responsive design -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Page title shown in browser tab -->
+    <title>J's Gallery</title>
+    
+    <style>
+        /* CSS Reset and Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Georgia, serif;
+            line-height: 1.6;
+            color: #000;
+            background-color: #d3d3d3;
+        }
+
+        
+        .container {
+            max-width: 700px;
+            margin: 0 auto;
+            padding: 20px; 
+            background-color: #d3d3d3;
+        }
+
+        /* Main heading styling */
+        h1 {
+            font-size: 3.5rem;
+            text-align: center;
+            font-weight: normal;
+            margin-bottom: 20px;
+            font-family: Georgia, serif;
+        }
+
+        /* Navigation bar styling */
+        nav {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        nav a {
+            color: #0000EE;
+            text-decoration: underline;
+            margin: 0 15px;
+            font-size: 1rem;
+        }
+
+        nav a:hover {
+            color: #551A8B;
+        }
+
+        /* Content section with text and wrapped image */
+        .content {
+            font-size: 0.85rem;
+            margin-bottom: 10px;
+        }
+
+        /* Float image to the right of text */
+        .content img {
+            float: right;
+            width: 300px;
+            height: auto;
+            margin: 0 0 15px 15px;
+        }
+
+        .content p {
+            text-align: justify;
+            margin-bottom: 15px;
+        }
+
+        /* Clear floats after content section */
+        .clearfix::after {
+            content: "";
+            display: table;
+            clear: both;
+        }
+
+        /* Gallery grid using  the Flexbox */
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0;
+            margin-top: 20px;
+        }
+
+        /* Gallery items - images and videos */
+        .gallery-item {
+            height: 250px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        
+        .gallery-item img,
+        .gallery-item video {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        
+        .gallery-item:nth-child(1) {
+            flex: 1 1 50%;
+        }
+
+        .gallery-item:nth-child(2) {
+            flex: 1 1 20%;
+        }
+
+        
+        .gallery-item:nth-child(3) {
+            flex: 1 1 32%;
+        }
+
+        .gallery-item:nth-child(4) {
+            flex: 1 1 50%;
+        }
+
+        
+        .gallery-item:nth-child(5) {
+            flex: 1 1  50%;
+        }
+
+        .gallery-item:nth-child(6) {
+            flex: 1 1 20%;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Main container forthe content -->
+    <div class="container">
+        <!-- Page header -->
+        <header>
+            <h1>J's Gallery</h1>
+            
+            <!-- Navigations menu -->
+            <nav>
+                <a href="#">Home</a>
+                <a href="#">About</a>
+                <a href="#">Gallery</a>
+            </nav>
+        </header>
+
+        <!-- Main content area -->
+        <main>
+            <!-- section with text and wrapped image -->
+            <section class="content clearfix">
+                <!-- Wrapped image (cow image) -->
+                <img src="photos for ex3/COW.jpg"  alt=" cow in field">
+                
+                <!--  text -->
+                <p>
+                    Lorem ipsum odor amet, consectetuer adipiscing elit. Praesent mollis adipiscing per id libero libero. 
+                    Tempus pretium netus molestie scelerisque facilisis tristique volutpat ultricies. Nostra ligula ac pulvinar 
+                    rutrum non rhoncus mauris facilisi. Quisque maximus commodo sollicitudin, montes congue imperdiet. Est malesuada 
+                    vivamus vestibulum ante aenean class. Per integer aptent ullamcorper sagittis posuere dignissim morbi 
+                    scelerisque. Fringilla primis sagittis lorem erat integer; vulputate nullam. Porta purus habitant id fermentum 
+                    nec ex, proin mauris sem.
+                </p>
+                
+                <p>
+                    Lectus ultrices nibh lobortis tempus facilisis sit conubia taciti. Non torquent amet nibh elit ante fermentum 
+                    praesent cras. Et suspendisse egestas eros erat aptent sollicitudin. Nulla tortor purus posuere auctor 
+                    himenaeos malesuada. Turpis phasellus enim venenatis aliquam pellentesque senectus, id ultrices. Praesent tellus 
+                    consequat phasellus cubilia mattis mauris natoque litora. Fringilla cursus montes inceptos nec venenatis platea.
+                </p>
+            </section>
+
+            <!-- Gallery grid section -->
+            <section class="gallery">
+                <!--  item 1: Video -->
+                <div class="gallery-item">
+                    <video controls>
+                        <source src="photos for ex3/leafvid.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+
+                <!-- item 2: Train station image -->
+                <div class="gallery-item">
+                    <img src="photos for ex3/img4598.jpg" alt="Foggy train station platform">
+                </div>
+
+                <!-- item 3: Vintage camera image -->
+                <div class="gallery-item">
+                    <img src="photos for ex3/img4532.jpg" alt=" camera on piano keys">
+                </div>
+
+                <!--  item 4: Snowy mountain image -->
+                <div class="gallery-item">
+                    <img src="photos for ex3/photo_2018_02_01.jpg" alt="Snowy mountain peaks ">
+                </div>
+
+                <!--  item 5: Mountain landscape image -->
+                <div class="gallery-item">
+                    <img src="photos for ex3/photo_2018_02_31.jpg" alt="Mountain landscape at sunset">
+                </div>
+
+                <!-- item 6: Old building with car image -->
+                <div class="gallery-item">
+                    <img src="photos for ex3/car.jpg" alt=" car covered in snow">
+                </div>
+            </section>
+        </main>
+    </div>
+</body>
+
+</html>
